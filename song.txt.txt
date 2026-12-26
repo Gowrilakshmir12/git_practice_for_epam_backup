@@ -5,6 +5,7 @@ this is line common to both the branches.
 this is changes from main to cause conflict.
 this is changes made in feature to make conflict
 
-this is for understanding flags
+this is for understanding flag
 
+THIS IS CHANGES FROM BRANCH MAIN. WILL THIS BE GONE IF I CHECKOUT TO FEATURE BRANCH WITHOUT COMMITTING.
 
